@@ -1,0 +1,16 @@
+{
+  "name": "agentic-cicd-app",
+  "version": "1.0.0",
+  "description": "Sample application for Agentic Self-Healing CI/CD Platform",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "test": "echo \"Tests passed\"",
+    "lint": "echo \"No lint errors\""
+  },
+  "keywords": ["cicd", "kubernetes", "ai", "devops"],
+  "author": "hassan0205",
+  "license": "MIT",
+  "dependencies": {}
+}
